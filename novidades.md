@@ -235,3 +235,7 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-11-27 | GPT-6.2 na aba Chat | 2026-11-17 (publicado 20/11) | help.openai.com release notes 23/11 | descartado: mesmo modelo, sem capacidade nova
 2026-11-27 | Gemini: histórico separado do treino | 2026-11-24 | secundárias (sem post em blog.google) | descartado: sem fonte primária
 2026-11-27 | Gemini computer use no Mac | sem data primária | secundária | descartado: padrão esgotado
+2026-11-30 | Claude envia/salva arquivos em apps conectados (beta) | 2026-11-24 | support.claude.com release notes | descartado: incremental, já descartado 25, 26 e 27/11
+2026-11-30 | MCP skills/Tasks/Elicitation | 2026-11-24 | claude.com/blog | descartado: foco em quem constrói servidores MCP
+2026-11-30 | Gemini CLI/Antigravity unban e SMS verification | 2026-11-30 | secundária (theoptimist.news) | descartado: política de conta/dev, sem primária
+2026-11-30 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão

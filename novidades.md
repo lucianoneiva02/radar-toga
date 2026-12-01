@@ -243,3 +243,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-01 | Monthly recap fora de beta | 2026-07-09 | support.claude.com release notes | descartado: painel de uso
 2026-12-01 | Claude Mythos em AWS GovCloud para cyber defenders | 2026-11-30 | claude.com/blog | descartado: setor público, nicho
 2026-12-01 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-01 | Live events no ChatGPT | 2026-11-30 | help.openai.com release notes | descartado: só EUA, consumo
+2026-12-01 | ChatGPT Chat e Work unificados, limite compartilhado | ~2026-11-24/26 | secundária (industryodisha) | descartado: Pro em teste, mudança de limite, sem primária
+2026-12-01 | Gemini Canvas dicas | 2026-11-23 | blog.google | descartado: recurso existente
+2026-12-01 | Gemini importar histórico de outras IAs | 2026-11-19 | blog.google | descartado: 12 dias
+2026-12-01 | Google Connected Apps (varejo/finanças EUA) | 2026-11-20 | blog.google | descartado: EUA, consumo, 11 dias

@@ -81,3 +81,4 @@ Calculadora Jurídica · Consultor da Reforma Tributária · Cérebro 3.0/Obsidi
 2026-11-27 | SEM NOVIDADE QUALIFICADA | nenhuma pauta passou | — | — | — | —
 2026-11-30 | SEM NOVIDADE QUALIFICADA | nenhuma pauta passou | — | — | — | —
 2026-12-01 | SEM NOVIDADE QUALIFICADA | nenhuma pauta passou | — | — | — | —
+2026-12-01 | Material extra (pedido do Luciano) | Claude Projects beta em Team/Enterprise | capacidade nova de chat/agente (fora da regra de novidade) | Anthropic | 2026-09-17 (Pro/Max); Team/Enterprise 2026-11-30 | claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise

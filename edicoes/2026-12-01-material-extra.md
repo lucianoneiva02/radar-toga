@@ -13,3 +13,5 @@ Um projeto no Claude agora vira uma conversa só: você manda os pedidos e ele a
 
 *🔑 Como acessar*
 Beta em Team e Enterprise, na web, desktop e mobile: Projects na barra lateral, depois New project. No Enterprise fica desligado até um Owner ativar em Organization settings > Projects. No Team, liga sozinho a partir de 9/12, a menos que o Owner marque "Keep disabled". Gasta o limite do plano mais rápido que um chat comum. Os projetos atuais viram "classic" e continuam como estão. Fica de fora quem usa retenção zero de dados, HIPAA-ready ou chaves de criptografia próprias.
+
+Fonte: https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise

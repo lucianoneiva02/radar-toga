@@ -80,3 +80,4 @@ Calculadora Jurídica · Consultor da Reforma Tributária · Cérebro 3.0/Obsidi
 2026-11-26 | SEM NOVIDADE QUALIFICADA | nenhuma pauta passou | — | — | — | —
 2026-11-27 | SEM NOVIDADE QUALIFICADA | nenhuma pauta passou | — | — | — | —
 2026-11-30 | SEM NOVIDADE QUALIFICADA | nenhuma pauta passou | — | — | — | —
+2026-12-01 | SEM NOVIDADE QUALIFICADA | nenhuma pauta passou | — | — | — | —

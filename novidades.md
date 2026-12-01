@@ -239,3 +239,7 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-11-30 | MCP skills/Tasks/Elicitation | 2026-11-24 | claude.com/blog | descartado: foco em quem constrói servidores MCP
 2026-11-30 | Gemini CLI/Antigravity unban e SMS verification | 2026-11-30 | secundária (theoptimist.news) | descartado: política de conta/dev, sem primária
 2026-11-30 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-01 | Projects (beta) Team/Enterprise | 2026-09-17 (redesign) | claude.com/blog, support.claude.com release notes | descartado: 1ª aparição 75 dias, só expansão de plano, foco dev, post de 30/11 não abriu
+2026-12-01 | Monthly recap fora de beta | 2026-07-09 | support.claude.com release notes | descartado: painel de uso
+2026-12-01 | Claude Mythos em AWS GovCloud para cyber defenders | 2026-11-30 | claude.com/blog | descartado: setor público, nicho
+2026-12-01 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão

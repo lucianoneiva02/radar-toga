@@ -63,3 +63,4 @@ Hub: [[00-radar-toga-v6]]. Narrativa V1–V4 em [[radar-toga]].
 2026-11-26 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; Reflect descartado (1ª aparição 09/07)
 2026-11-27 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; Copilot Ignite (17/11) fora da janela, entrada sem título da Anthropic inverificável
 2026-11-30 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; nada novo em Anthropic/Microsoft desde 24/11, OpenAI/Google inacessíveis
+2026-12-02 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; Apple Watch e Android Auto descartados (consumo)

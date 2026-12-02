@@ -248,3 +248,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-01 | Gemini Canvas dicas | 2026-11-23 | blog.google | descartado: recurso existente
 2026-12-01 | Gemini importar histórico de outras IAs | 2026-11-19 | blog.google | descartado: 12 dias
 2026-12-01 | Google Connected Apps (varejo/finanças EUA) | 2026-11-20 | blog.google | descartado: EUA, consumo, 11 dias
+2026-12-02 | Claude for Apple Watch | 2026-12-01 | support.claude.com release notes | descartado: relógio/consumo, sem uso no escritório
+2026-12-02 | Gemini no Android Auto (Android Drop) | 2026-12-01 | secundárias (blog.google não abriu) | descartado: Android/carro, consumo
+2026-12-02 | Monthly recap: time spent | 2026-12-01 | support.claude.com release notes | descartado: painel de uso
+2026-12-02 | Projects beta Team/Enterprise | 2026-09-17 (redesign) | claude.com/blog 30/11 | descartado: já tratado em 01/12
+2026-12-02 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão

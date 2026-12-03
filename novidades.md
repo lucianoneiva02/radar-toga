@@ -253,3 +253,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-02 | Monthly recap: time spent | 2026-12-01 | support.claude.com release notes | descartado: painel de uso
 2026-12-02 | Projects beta Team/Enterprise | 2026-09-17 (redesign) | claude.com/blog 30/11 | descartado: já tratado em 01/12
 2026-12-02 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-03 | Dots no ChatGPT Plus, Pro EEA/UK/CH, Activity view | 2026-09-29 (dots) | help.openai.com release notes | descartado: expansão de plano, incremental, já pautado 30/09 e 29/10
+2026-12-03 | Login com 1Password no ChatGPT Work/dots | 2026-08-25 (cloud browser login); 1Password for Agents ~2026-11-05 | help.openai.com release notes | descartado: >7 dias
+2026-12-03 | Claude Managed Agents no Bedrock (preview) e Claude on-prem AWS AI Factories | 2026-12-02 | claude.com/blog | descartado: AWS/infra, nicho
+2026-12-03 | Salesforce plugin atualizado no ChatGPT (beta) | 2026-12-02 | help.openai.com release notes | descartado: nicho CRM
+2026-12-03 | Declaração conjunta pós-quântica | 2026-12-02 | anthropic.com/news | descartado: não é produto

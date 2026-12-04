@@ -263,3 +263,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-04 | Claude Design movido para dentro do Claude | 2026-04-17 (lançamento); 2026-09-16 (merge) | claude.com/changelog, techcrunch | descartado: produto antigo
 2026-12-04 | Plugins page em Team | 2026-11-30 | claude.com/changelog | descartado: incremental, organização
 2026-12-04 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-04 (busca web extra) | Gemini 4 Live e Live Translate (voz) | 2026-12-02 | secundárias (therundown.ai), blog.google inacessível | descartado: consumo/voz, sem primária
+2026-12-04 (busca web extra) | Gemini "Tasks" (tarefas únicas/recorrentes, Android Drop) | ~2026-12-01/02 | secundária (jetstream.blog) | pendente: sem primária, Android; verificar quando blog.google liberar
+2026-12-04 (busca web extra) | Copilot standalone sem licença M365 | 2026-12-01 | secundárias (neowin) | descartado: licenciamento, sem primária (learn.microsoft.com inacessível)
+2026-12-04 (busca web extra) | Copilot Chat: conectores federados criam/editam conteúdo em terceiros | ~2026-12 | secundária | pendente: sem primária; verificar quando learn.microsoft.com liberar
+2026-12-04 (busca web extra) | Dots no Plus/EU, Wallet, app mobile redesenhado | 2026-12-02 | techcrunch | descartado: expansão de plano, dots de 29/09

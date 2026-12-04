@@ -258,3 +258,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-03 | Claude Managed Agents no Bedrock (preview) e Claude on-prem AWS AI Factories | 2026-12-02 | claude.com/blog | descartado: AWS/infra, nicho
 2026-12-03 | Salesforce plugin atualizado no ChatGPT (beta) | 2026-12-02 | help.openai.com release notes | descartado: nicho CRM
 2026-12-03 | Declaração conjunta pós-quântica | 2026-12-02 | anthropic.com/news | descartado: não é produto
+2026-12-04 | Purview sensitivity labels GA no conector M365 | beta anterior | claude.com/changelog 2026-12-02 | descartado: GA de recurso existente, admin
+2026-12-04 | Claude auto-connect GA | anterior a 12/2026 | claude.com/changelog 2026-12-01 | descartado: admin, GA
+2026-12-04 | Claude Design movido para dentro do Claude | 2026-04-17 (lançamento); 2026-09-16 (merge) | claude.com/changelog, techcrunch | descartado: produto antigo
+2026-12-04 | Plugins page em Team | 2026-11-30 | claude.com/changelog | descartado: incremental, organização
+2026-12-04 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão

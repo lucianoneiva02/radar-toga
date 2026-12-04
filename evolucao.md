@@ -65,3 +65,4 @@ Hub: [[00-radar-toga-v6]]. Narrativa V1–V4 em [[radar-toga]].
 2026-11-30 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; nada novo em Anthropic/Microsoft desde 24/11, OpenAI/Google inacessíveis
 2026-12-02 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; Apple Watch e Android Auto descartados (consumo)
 2026-12-03 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; dots/1Password descartados por 1ª aparição antiga e expansão de plano
+2026-12-04 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; Purview GA, auto-connect GA e Design descartados (GA/admin/produto antigo)

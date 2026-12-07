@@ -268,3 +268,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-04 (busca web extra) | Copilot standalone sem licença M365 | 2026-12-01 | secundárias (neowin) | descartado: licenciamento, sem primária (learn.microsoft.com inacessível)
 2026-12-04 (busca web extra) | Copilot Chat: conectores federados criam/editam conteúdo em terceiros | ~2026-12 | secundária | pendente: sem primária; verificar quando learn.microsoft.com liberar
 2026-12-04 (busca web extra) | Dots no Plus/EU, Wallet, app mobile redesenhado | 2026-12-02 | techcrunch | descartado: expansão de plano, dots de 29/09
+2026-12-07 | MCP servers entregam skills e rodam tarefas no Claude | 2026-11-24 | claude.com/blog/category/announcements | descartado: 13 dias
+2026-12-07 | Gemini 4 Neon | 2026-11-18 | blog.google (via resultado de busca) | descartado: 19 dias
+2026-12-07 | Claude Terraform provider, controle de app mobile, hooks de inferência em upload | 2026-12-02/04 | claude.com/changelog | descartado: admin/infra
+2026-12-07 | ChatGPT Tax Checkup | 2026-12-03 | resumo de busca de help.openai.com (host inacessível) | descartado: consumo EUA, sem primária aberta
+2026-12-07 | Declaração conjunta Anthropic/OpenAI sobre criptografia | 2026-12-05 | anthropic.com/news | descartado: não é produto

@@ -273,3 +273,7 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-07 | Claude Terraform provider, controle de app mobile, hooks de inferência em upload | 2026-12-02/04 | claude.com/changelog | descartado: admin/infra
 2026-12-07 | ChatGPT Tax Checkup | 2026-12-03 | resumo de busca de help.openai.com (host inacessível) | descartado: consumo EUA, sem primária aberta
 2026-12-07 | Declaração conjunta Anthropic/OpenAI sobre criptografia | 2026-12-05 | anthropic.com/news | descartado: não é produto
+2026-12-08 | Editar plugins/skills direto no ChatGPT | 2026-12-03 | help.openai.com release notes | descartado: incremental, exige permissão de edição, plugins já pautados
+2026-12-08 | Composer predictions fora de beta (Pro) | beta anterior; GA 2026-12-04 | help.openai.com release notes | descartado: só Pro, ganho pequeno
+2026-12-08 | Claude Tag read-only GitHub | 2026-12-07 | claude.com/changelog | descartado: Slack/dev, nicho
+2026-12-08 | Gemini (blog.google) | — | — | não verificado: host fora da rede da sessão

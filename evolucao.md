@@ -67,3 +67,4 @@ Hub: [[00-radar-toga-v6]]. Narrativa V1–V4 em [[radar-toga]].
 2026-12-03 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; dots/1Password descartados por 1ª aparição antiga e expansão de plano
 2026-12-04 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; Purview GA, auto-connect GA e Design descartados (GA/admin/produto antigo)
 2026-12-07 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; MCP skills (13d) e Gemini 4 Neon (19d) descartados por janela
+2026-12-08 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; edição de plugins no ChatGPT e Composer predictions descartados (incremental/Pro)

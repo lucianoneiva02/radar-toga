@@ -277,3 +277,7 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-08 | Composer predictions fora de beta (Pro) | beta anterior; GA 2026-12-04 | help.openai.com release notes | descartado: só Pro, ganho pequeno
 2026-12-08 | Claude Tag read-only GitHub | 2026-12-07 | claude.com/changelog | descartado: Slack/dev, nicho
 2026-12-08 | Gemini (blog.google) | — | — | não verificado: host fora da rede da sessão
+2026-12-09 | Claude Tag GA no Slack | 2026-12-08 | claude.com/changelog | descartado: nicho (só Slack)
+2026-12-09 | QuickBooks/Accountant Suite plugins em Claude | 2026-02-24 (conector) | claude.com/blog 08/12, busca | descartado: 1ª aparição antiga, EUA, nicho contábil
+2026-12-09 | Workload Authorization Grant (padrão aberto de acesso de agentes) | 2026-12-08 | claude.com/blog | descartado: foco dev
+2026-12-09 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão

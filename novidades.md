@@ -281,3 +281,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-09 | QuickBooks/Accountant Suite plugins em Claude | 2026-02-24 (conector) | claude.com/blog 08/12, busca | descartado: 1ª aparição antiga, EUA, nicho contábil
 2026-12-09 | Workload Authorization Grant (padrão aberto de acesso de agentes) | 2026-12-08 | claude.com/blog | descartado: foco dev
 2026-12-09 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-10 | Explore (artefatos de colegas, beta Team/Enterprise) | 2026-12-09 | claude.com/changelog/explore-is-now-in-beta | usado
+2026-12-10 | Async tools GA | 2026-12-09 | claude.com/changelog | descartado: dev/plataforma
+2026-12-10 | M365 write tools ligando por padrão | 2026-12-09 | claude.com/changelog | descartado: admin
+2026-12-10 | Security Center GA, Centralized management GA, CMEK, IP Allowlist API | 2026-12-08/09 | claude.com/changelog | descartado: admin/segurança
+2026-12-10 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão

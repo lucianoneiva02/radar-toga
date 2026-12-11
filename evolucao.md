@@ -70,3 +70,4 @@ Hub: [[00-radar-toga-v6]]. Narrativa V1–V4 em [[radar-toga]].
 2026-12-08 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; edição de plugins no ChatGPT e Composer predictions descartados (incremental/Pro)
 2026-12-09 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; Claude Tag GA (Slack) e QuickBooks (1ª aparição fev/2026) descartados
 2026-12-10 | Sem feedback novo registrado (feedback.md só até 01/10) | Pautei capacidade nova de colaboração em Claude (Explore); disponibilidade por plano e risco de dados na cópia ditos com honestidade
+2026-12-11 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; Duet GA descartado (mudança de status, já pautado 22/10)

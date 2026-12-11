@@ -286,3 +286,7 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-10 | M365 write tools ligando por padrão | 2026-12-09 | claude.com/changelog | descartado: admin
 2026-12-10 | Security Center GA, Centralized management GA, CMEK, IP Allowlist API | 2026-12-08/09 | claude.com/changelog | descartado: admin/segurança
 2026-12-10 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-11 | Claude Duet fora de research preview | 2026-10-21 (preview); status 2026-12-10 | claude.com/changelog | descartado: mudança de status, já pautado 22/10
+2026-12-11 | Accept artifact invites com conta existente | 2026-12-10 | claude.com/changelog | descartado: incremental, ligado ao Explore de ontem
+2026-12-11 | Dots/Wallet/Real Estate plugin no ChatGPT | 2026-09-29 (dots) | techcrunch, releasebot | descartado: já pautado, nicho, sem primária
+2026-12-11 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão

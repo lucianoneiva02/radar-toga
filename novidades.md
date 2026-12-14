@@ -290,3 +290,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-11 | Accept artifact invites com conta existente | 2026-12-10 | claude.com/changelog | descartado: incremental, ligado ao Explore de ontem
 2026-12-11 | Dots/Wallet/Real Estate plugin no ChatGPT | 2026-09-29 (dots) | techcrunch, releasebot | descartado: já pautado, nicho, sem primária
 2026-12-11 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-14 | Ask about your VS Code terminal | 2026-12-13 | claude.com/changelog | descartado: dev, nicho
+2026-12-14 | Dispatch no Cowork aposentado | 2026-12-11 | claude.com/changelog | descartado: remoção de recurso
+2026-12-14 | Claude Code resume e controles admin 3P | 2026-12-07/11 | claude.com/changelog | descartado: dev/admin
+2026-12-14 | Duet fora de research preview | 2026-10-21 (preview); 2026-12-10 | claude.com/blog | descartado: mudança de status, já pautado 22/10
+2026-12-14 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão

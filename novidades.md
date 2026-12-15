@@ -295,3 +295,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-14 | Claude Code resume e controles admin 3P | 2026-12-07/11 | claude.com/changelog | descartado: dev/admin
 2026-12-14 | Duet fora de research preview | 2026-10-21 (preview); 2026-12-10 | claude.com/blog | descartado: mudança de status, já pautado 22/10
 2026-12-14 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-15 | Claude pede arquivo completo do M365 via conector (GA) | 2026-12-11 | claude.com/changelog/request-full-microsoft-365-files | usado
+2026-12-15 | Move chats into projects (beta) | 2026-12-14 | claude.com/changelog/move-chats-into-projects | descartado: incremental, organização de chats
+2026-12-15 | Home Screen widget pelo Claude mobile (beta) | 2026-12-14 | claude.com/changelog | descartado: consumo mobile
+2026-12-15 | Model router Auto, Plugins API GA, Home em Organization settings | 2026-12-14 | claude.com/changelog | descartado: admin/Enterprise
+2026-12-15 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão

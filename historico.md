@@ -91,3 +91,4 @@ Calculadora Jurídica · Consultor da Reforma Tributária · Cérebro 3.0/Obsidi
 2026-12-10 | Novidade do dia | Claude Explore: página de artefatos compartilhados (beta) | capacidade nova de chat/colaboração | Anthropic | 2026-12-09 | claude.com/changelog/explore-is-now-in-beta
 2026-12-11 | SEM NOVIDADE QUALIFICADA | nenhuma pauta passou | — | — | — | —
 2026-12-14 | SEM NOVIDADE QUALIFICADA | nenhuma pauta passou | — | — | — | —
+2026-12-15 | Novidade do dia | Claude pede arquivo completo do Microsoft 365 (conector) | agente/conector | Anthropic | 2026-12-11 | claude.com/changelog/request-full-microsoft-365-files

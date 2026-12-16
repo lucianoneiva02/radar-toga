@@ -300,3 +300,9 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-15 | Home Screen widget pelo Claude mobile (beta) | 2026-12-14 | claude.com/changelog | descartado: consumo mobile
 2026-12-15 | Model router Auto, Plugins API GA, Home em Organization settings | 2026-12-14 | claude.com/changelog | descartado: admin/Enterprise
 2026-12-15 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-16 | GPT-6.3 Astra: áudio e vídeo nativos no ChatGPT | 2026-12-11 | openai.com/index/introducing-gpt-6-3-astra | usado
+2026-12-16 | Nano Banana 3 (layers, PNG transparente) | 2026-12-08 | 9to5google, ghacks (sem primária aberta) | descartado: 8 dias
+2026-12-16 | Claude Design embutido no Claude | 2026-04-17 (Design); 2026-12-14 | claude.com/changelog | descartado: 1ª aparição antiga, só mudança de local
+2026-12-16 | Voice no Claude Code, MCP events no Claude Code, SSH Desktop GA | 2026-12-15 | claude.com/changelog | descartado: dev
+2026-12-16 | Salesforce in Claude GA | 2026-12-15 | claude.com/changelog | descartado: nicho
+2026-12-16 | Google/Microsoft (fontes) | — | — | não verificado: blog.google fora da rede

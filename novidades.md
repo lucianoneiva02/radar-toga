@@ -306,3 +306,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-16 | Voice no Claude Code, MCP events no Claude Code, SSH Desktop GA | 2026-12-15 | claude.com/changelog | descartado: dev
 2026-12-16 | Salesforce in Claude GA | 2026-12-15 | claude.com/changelog | descartado: nicho
 2026-12-16 | Google/Microsoft (fontes) | — | — | não verificado: blog.google fora da rede
+2026-12-17 | Sign in with Claude em plugins (beta) | 2026-12-16 (auto-connect 2026-11-03) | claude.com/changelog/sign-in-with-claude-is-now-available | descartado: incremental, só login
+2026-12-17 | Claude for Word lista redlines | 2026-12-16 | claude.com/changelog | descartado: padrão editor de documento
+2026-12-17 | Claude for PowerPoint slides em paralelo | 2026-12-16 | claude.com/changelog | descartado: padrão editor + velocidade
+2026-12-17 | Claude profiles no Max | 2026-12-15 | claude.com/changelog | descartado: social
+2026-12-17 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão

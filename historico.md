@@ -94,3 +94,4 @@ Calculadora Jurídica · Consultor da Reforma Tributária · Cérebro 3.0/Obsidi
 2026-12-15 | Novidade do dia | Claude pede arquivo completo do Microsoft 365 (conector) | agente/conector | Anthropic | 2026-12-11 | claude.com/changelog/request-full-microsoft-365-files
 2026-12-16 | Novidade do dia | GPT-6.3 Astra: áudio e vídeo direto no ChatGPT | modelo novo com capacidade | OpenAI | 2026-12-11 | openai.com/index/introducing-gpt-6-3-astra
 2026-12-17 | SEM NOVIDADE QUALIFICADA | nenhuma pauta passou | — | — | — | —
+2026-12-18 | Novidade do dia | Claude Quick write: ditado em qualquer app (beta, Desktop) | capacidade nova de chat/agente | Anthropic | 2026-12-17 | claude.com/changelog/dictate-with-quick-write

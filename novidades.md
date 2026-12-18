@@ -311,3 +311,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-17 | Claude for PowerPoint slides em paralelo | 2026-12-16 | claude.com/changelog | descartado: padrão editor + velocidade
 2026-12-17 | Claude profiles no Max | 2026-12-15 | claude.com/changelog | descartado: social
 2026-12-17 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-18 | Quick write: ditar em qualquer app no Claude Desktop (beta) | 2026-12-17 | claude.com/changelog/dictate-with-quick-write | usado
+2026-12-18 | Connect multiple Google accounts (beta) | 2026-12-16 | claude.com/changelog/connect-multiple-google-accounts | descartado: incremental, reserva
+2026-12-18 | Sheets/Whiteboards/Motion GA, Data certified queries | 2026-12-17 (betas de 11/11) | claude.com/changelog | descartado: mudança de status/padrão editor
+2026-12-18 | Smart Reports MCP, ZDR Frontier Safeguards, MCP tunnels GA | 2026-12-16/17 | claude.com/changelog | descartado: admin/Enterprise
+2026-12-18 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão

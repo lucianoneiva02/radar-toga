@@ -316,3 +316,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-18 | Sheets/Whiteboards/Motion GA, Data certified queries | 2026-12-17 (betas de 11/11) | claude.com/changelog | descartado: mudança de status/padrão editor
 2026-12-18 | Smart Reports MCP, ZDR Frontier Safeguards, MCP tunnels GA | 2026-12-16/17 | claude.com/changelog | descartado: admin/Enterprise
 2026-12-18 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-21 | Tradução ao vivo no Claude mobile (beta, Pro/Max/Ultra) | 2026-12-17 | claude.com/changelog/claude-translates-face-to-face-conversations | usado
+2026-12-21 | Transfer files with connectors GA | 2026-11-24 (beta); GA 2026-12-18 | claude.com/changelog/files-now-work-with-connectors | descartado: mudança de status, já descartado antes
+2026-12-21 | Skills from MCP servers GA | 2026-12-18 (saiu de beta) | claude.com/changelog | descartado: mudança de status
+2026-12-21 | Saved logins / verification codes em browser tasks | 2026-12-18 | claude.com/changelog | descartado: padrão esgotado (agente no navegador)
+2026-12-21 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão

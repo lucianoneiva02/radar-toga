@@ -76,3 +76,4 @@ Hub: [[00-radar-toga-v6]]. Narrativa V1–V4 em [[radar-toga]].
 2026-12-16 | Feedback.md sem registro desde out/2026 (nenhuma entrada para as edições recentes) | Sem sinal; pautei capacidade nova de grande alcance com uso testável, só a capacidade (áudio/vídeo), sem benchmark
 2026-12-17 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; Sign in with Claude descartado (login, auto-connect desde 03/11)
 2026-12-18 | Sem feedback novo registrado (feedback.md só até 01/10) | Pautei capacidade nova de grande alcance (ditado em qualquer app), disponibilidade e limite de admin ditos com honestidade
+2026-12-21 | Sem feedback novo registrado (feedback.md só até 01/10) | Pautei capacidade nova de voz com limite de uso jurídico dito com honestidade

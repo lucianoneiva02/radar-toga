@@ -321,3 +321,7 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-21 | Skills from MCP servers GA | 2026-12-18 (saiu de beta) | claude.com/changelog | descartado: mudança de status
 2026-12-21 | Saved logins / verification codes em browser tasks | 2026-12-18 | claude.com/changelog | descartado: padrão esgotado (agente no navegador)
 2026-12-21 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-22 | Claude Opus 5.6 e Sonnet 5.6 (GA, 2x limite até 03/01) | 2026-12-21 | anthropic.com/news/claude-opus-5-6 | usado
+2026-12-22 | Claude 3D Builds (beta, individual) | 2026-12-21 | claude.com/changelog/design-3d-parts-in-claude | descartado: nicho
+2026-12-22 | Duet: escolher modelo e esforço | 2026-12-21 | claude.com/changelog | descartado: incremental, Duet já pautado
+2026-12-22 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão

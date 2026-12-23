@@ -325,3 +325,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-22 | Claude 3D Builds (beta, individual) | 2026-12-21 | claude.com/changelog/design-3d-parts-in-claude | descartado: nicho
 2026-12-22 | Duet: escolher modelo e esforço | 2026-12-21 | claude.com/changelog | descartado: incremental, Duet já pautado
 2026-12-22 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-23 | Projects can message each other (beta, Pro/Max/Ultra) | 2026-12-22 | claude.com/changelog/projects-can-message-each-other | usado
+2026-12-23 | GPT-Live-1.2 vídeo ao vivo no ChatGPT voice | 2026-12-18 | secundária (letsdatascience) | descartado: sem primária, voz mobile
+2026-12-23 | ChatGPT Chat e Work unificados (Pro) | 2026-12-14 | secundária (cryptobriefing) | descartado: 9 dias, só Pro
+2026-12-23 | Saved logins/secure form PINs em browser tasks | 2026-12-18 | claude.com/changelog | descartado: padrão esgotado, 5 dias
+2026-12-23 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão

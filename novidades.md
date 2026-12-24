@@ -330,3 +330,7 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-23 | ChatGPT Chat e Work unificados (Pro) | 2026-12-14 | secundária (cryptobriefing) | descartado: 9 dias, só Pro
 2026-12-23 | Saved logins/secure form PINs em browser tasks | 2026-12-18 | claude.com/changelog | descartado: padrão esgotado, 5 dias
 2026-12-23 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-24 | Gemini agent (aba Agent, briefings) | 2026-12-14 | secundárias (9to5google, letsdatascience) | descartado: 10 dias, sem primária, só EUA/CA/AU/KR
+2026-12-24 | Your dot no Apple Watch (ChatGPT) | 2026-12-17 | busca secundária | descartado: nicho, sem primária, dots já pautado
+2026-12-24 | Claude changelog 23-24/12 | — | claude.com/changelog | descartado: sem entradas novas
+2026-12-24 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão

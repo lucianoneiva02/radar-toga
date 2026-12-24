@@ -98,3 +98,4 @@ Calculadora Jurídica · Consultor da Reforma Tributária · Cérebro 3.0/Obsidi
 2026-12-21 | Novidade do dia | Tradução ao vivo no app Claude mobile (beta) | capacidade nova de chat/voz | Anthropic | 2026-12-17 | claude.com/changelog/claude-translates-face-to-face-conversations
 2026-12-22 | Novidade do dia | Claude Opus 5.6 e Sonnet 5.6: gráficos/documentos densos, tarefa longa, volume | modelo novo com capacidade | Anthropic | 2026-12-21 | anthropic.com/news/claude-opus-5-6
 2026-12-23 | Novidade do dia | Claude Projects: projetos enviam mensagem a outros projetos (beta) | capacidade nova de chat/agente | Anthropic | 2026-12-22 (msg entre sessões Claude Code: 2026-08) | claude.com/changelog/projects-can-message-each-other
+2026-12-24 | SEM NOVIDADE QUALIFICADA | nenhuma pauta passou | — | — | — | —

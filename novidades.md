@@ -334,3 +334,9 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-24 | Your dot no Apple Watch (ChatGPT) | 2026-12-17 | busca secundária | descartado: nicho, sem primária, dots já pautado
 2026-12-24 | Claude changelog 23-24/12 | — | claude.com/changelog | descartado: sem entradas novas
 2026-12-24 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-25 | Gemini Helium (modelo barato para agentes) | 2026-12-18 | CNBC (sem primária) | descartado: sem primária, foco em custo de código
+2026-12-25 | OpenAI Voyager / GPT-Ada (acesso antecipado) | 2026-12-21 | secundária | descartado: só empresas/pesquisa, sem primária
+2026-12-25 | GPT-Live-1.2 vídeo ao vivo no ChatGPT voice | 2026-12-18 | secundária | descartado: sem primária, já descartado em 23/12
+2026-12-25 | Claude Conjectures | 2026-12-17 | anthropic.com/news | descartado: 8 dias
+2026-12-25 | Claude changelog/news 23-25/12 | — | claude.com/changelog | descartado: sem entradas novas
+2026-12-25 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão

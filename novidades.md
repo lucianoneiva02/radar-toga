@@ -340,3 +340,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-25 | Claude Conjectures | 2026-12-17 | anthropic.com/news | descartado: 8 dias
 2026-12-25 | Claude changelog/news 23-25/12 | — | claude.com/changelog | descartado: sem entradas novas
 2026-12-25 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-28 | Dot acompanha reuniões (ChatGPT Business) | 2026-12-22 | busca secundária | descartado: sem primária, só Business, dots já pautado
+2026-12-28 | Gemini agent / Live com tarefas | 2026-12-14 | secundárias | descartado: 14 dias, sem primária, só EUA/CA/AU/KR
+2026-12-28 | GPT-Live-1.2 vídeo ao vivo | 2026-12-18 | secundária | descartado: 10 dias, sem primária
+2026-12-28 | Claude changelog/news 23-28/12 | — | claude.com/changelog, anthropic.com/news | descartado: sem entradas novas
+2026-12-28 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão

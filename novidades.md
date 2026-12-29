@@ -345,3 +345,9 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-28 | GPT-Live-1.2 vídeo ao vivo | 2026-12-18 | secundária | descartado: 10 dias, sem primária
 2026-12-28 | Claude changelog/news 23-28/12 | — | claude.com/changelog, anthropic.com/news | descartado: sem entradas novas
 2026-12-28 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-29 | ChatGPT workspace para times de marketing | ~2026-12-22 | MarketingProfs (secundária) | descartado: sem primária, nicho
+2026-12-29 | Gemini Live 1 / Live Duplex 1; Immersive Audio Overviews (Notebook) | ~2026-12-16 | secundária | descartado: 13 dias, sem primária
+2026-12-29 | Meta Muse na Índia (iOS) | ~2026-12-24 | secundária | descartado: regional, sem primária
+2026-12-29 | Salesforce amplia integração com Claude | ~2026-12-18 | secundária | descartado: terceiro, sem primária
+2026-12-29 | Claude changelog/news 22-29/12 | — | claude.com/changelog, anthropic.com/news | descartado: sem entradas novas
+2026-12-29 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão

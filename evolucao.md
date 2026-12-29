@@ -81,3 +81,4 @@ Hub: [[00-radar-toga-v6]]. Narrativa V1–V4 em [[radar-toga]].
 2026-12-23 | Sem feedback novo registrado (feedback.md só até 01/10) | Pautei capacidade nova em Projects (agente/colaboração), só a capacidade; beta, planos e privacidade entre projetos ditos com honestidade
 2026-12-24 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; Gemini agent (10 dias, sem primária) e dot no Apple Watch descartados
 2026-12-25 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; Helium e Voyager sem primária, Conjectures com 8 dias
+2026-12-29 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; candidatos só em secundárias, changelog Claude sem entradas novas

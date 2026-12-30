@@ -351,3 +351,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-29 | Salesforce amplia integração com Claude | ~2026-12-18 | secundária | descartado: terceiro, sem primária
 2026-12-29 | Claude changelog/news 22-29/12 | — | claude.com/changelog, anthropic.com/news | descartado: sem entradas novas
 2026-12-29 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-30 | Claude voz executa tarefas de arquivo (docs/slides/planilhas, beta) | 2026-12-11 | claude.com/changelog/request-work-in-voice-mode | descartado: 19 dias
+2026-12-30 | Gemini Helium | ~2026-12-18 | secundária | descartado: sem primária, 12 dias
+2026-12-30 | Skydive (OpenAI, agente desktop) | ~2026-12-14 | secundária | descartado: 16 dias, sem primária
+2026-12-30 | Claude changelog/news 23-30/12 | — | claude.com/changelog, anthropic.com/news | descartado: sem entradas novas
+2026-12-30 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão

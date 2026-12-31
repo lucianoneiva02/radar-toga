@@ -356,3 +356,9 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-30 | Skydive (OpenAI, agente desktop) | ~2026-12-14 | secundária | descartado: 16 dias, sem primária
 2026-12-30 | Claude changelog/news 23-30/12 | — | claude.com/changelog, anthropic.com/news | descartado: sem entradas novas
 2026-12-30 | OpenAI/Google (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2026-12-31 | Copilot recebe Opus 5.6/Sonnet 5.6 | ~2026-12-22 | secundária (DEV Community) | descartado: sem primária, 9 dias, modelo já pautado
+2026-12-31 | Gemini Helium | ~2026-12-18 | secundária | descartado: sem primária, 13 dias
+2026-12-31 | Skydive / computer use no ChatGPT desktop | ~2026-12-14 | secundária | descartado: 17 dias, sem primária, agente que clica
+2026-12-31 | Gemini agent | 2026-12-14 | secundária | descartado: 17 dias, sem primária, só 4 países
+2026-12-31 | Claude changelog/news 23-31/12 | — | claude.com/changelog, anthropic.com/news | descartado: sem entradas novas de produto
+2026-12-31 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão

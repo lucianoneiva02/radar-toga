@@ -83,3 +83,4 @@ Hub: [[00-radar-toga-v6]]. Narrativa V1–V4 em [[radar-toga]].
 2026-12-25 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; Helium e Voyager sem primária, Conjectures com 8 dias
 2026-12-29 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; candidatos só em secundárias, changelog Claude sem entradas novas
 2026-12-30 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; voz com tarefas de arquivo (19 dias) e candidatos sem primária descartados
+2026-12-31 | Sem feedback novo registrado (feedback.md só até 01/10) | Dia sem pauta qualificada: não forçar; candidatos só em secundárias e fora da janela de 7 dias

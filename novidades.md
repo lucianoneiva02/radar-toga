@@ -362,3 +362,8 @@ Lê só os últimos 60 dias. Hub: [[00-radar-toga-v6]]. Só anexar ao fim do arq
 2026-12-31 | Gemini agent | 2026-12-14 | secundária | descartado: 17 dias, sem primária, só 4 países
 2026-12-31 | Claude changelog/news 23-31/12 | — | claude.com/changelog, anthropic.com/news | descartado: sem entradas novas de produto
 2026-12-31 | OpenAI/Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão
+2027-01-01 | Som em projetos no ChatGPT e Codex | 2026-12-23 | help.openai.com release notes | descartado: 9 dias
+2027-01-01 | Dot acompanha reuniões (macOS, Business/Enterprise) | 2026-12-22 | help.openai.com release notes | descartado: 10 dias, padrão Meetings já pautado
+2027-01-01 | ChatGPT Voice Live 1.2 com vídeo e tela | 2026-12-18 | help.openai.com release notes | descartado: 14 dias
+2027-01-01 | Claude changelog/news | — | claude.com/changelog, anthropic.com/news | descartado: sem entradas novas de produto
+2027-01-01 | Google/Microsoft (fontes) | — | — | não verificado: hosts fora da rede da sessão
